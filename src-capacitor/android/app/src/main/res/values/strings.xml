@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">vfa</string>
+    <string name="title_activity_main">vfa</string>
+    <string name="package_name">vfa.trungbb</string>
+    <string name="custom_url_scheme">vfa.trungbb</string>
+</resources>

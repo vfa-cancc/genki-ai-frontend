@@ -1,0 +1,10 @@
+{
+  "appId": "vfa.trungbb",
+  "appName": "vfa",
+  "bundledWebRuntime": false,
+  "npmClient": "yarn",
+  "webDir": "www",
+  "server": {
+    "url": "http://192.168.4.213:9500"
+  }
+}

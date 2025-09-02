@@ -1,0 +1,7 @@
+{
+  "appId": "vfa.trungbb",
+  "appName": "vfa",
+  "bundledWebRuntime": false,
+  "npmClient": "yarn",
+  "webDir": "www"
+}
